@@ -82,15 +82,6 @@ npm run preview  # preview the production build
 npm run lint     # run eslint
 ```
 
-### Project structure
-```
-src/App.tsx              # the entire site (sections, styles, hooks)
-public/img/food/         # menu food photography
-public/img/shots/        # product screenshots for the "See it live" section
-```
-
-> **Swapping screenshots:** drop real captures over `public/img/shots/dashboard.svg`,
-> `menu.svg` and `bookings.svg` (16:10 works best), then `npm run build`.
 
 ---
 
